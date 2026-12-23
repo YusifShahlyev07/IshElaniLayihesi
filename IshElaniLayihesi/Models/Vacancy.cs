@@ -15,5 +15,18 @@ namespace IshElaniLayihesi.Models
         public int MaxAge { get; set; }
         public bool IsActive { get; set; } = true;
         public DateTime? CreatedAt { get; set; }
+
+        public void ShowVacancy()
+        {
+            Console.WriteLine($"ID: {ID}");
+            Console.WriteLine($"Employer ID: {EmployerID}");
+            Console.WriteLine($"Title: {Title}");
+            Console.WriteLine($"Description: {Description}");
+            Console.WriteLine($"Skills: {string.Join(", ", Skills)}");
+            Console.WriteLine($"Minimum Age: {MinAge}");
+            Console.WriteLine($"Maximum Age: {MaxAge}");
+            Console.WriteLine($"Is Active: {IsActive}");
+            Console.WriteLine($"Created At: {CreatedAt}");
+        }
     }
 }

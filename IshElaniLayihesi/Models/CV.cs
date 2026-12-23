@@ -29,5 +29,51 @@ namespace IshElaniLayihesi.Models
 
         public string? GitLink { get; set; }
         public string? LinkedInLink { get; set; }
+
+
+		public void ShowCV()
+		{
+            Console.WriteLine($"ID: {ID}");
+            Console.WriteLine($"Speciality: {Speciality}");
+            Console.WriteLine("--------------------Education--------------------");
+			if (Educations.Count() == 0)
+			{
+                Console.WriteLine("No education");
+			}
+			for (int i = 0; i < Educations.Count(); i++)
+			{
+				Educations[i].Show();
+			}
+            Console.WriteLine();
+            Console.WriteLine("--------------------Language Skills--------------------");
+            if (Languages.Count() == 0)
+            {
+                Console.WriteLine("No language");
+            }
+            for (int i = 0; i < Languages.Count(); i++)
+            {
+                Languages[i].Show();
+            }
+            Console.WriteLine();
+            Console.WriteLine("--------------------Work Experiences--------------------");
+            if (Works.Count() == 0)
+            {
+                Console.WriteLine("No work experience");
+            }
+            for (int i = 0; i < Works.Count(); i++)
+            {
+                Works[i].Show();
+            }
+            Console.WriteLine();
+            Console.WriteLine("--------------------Skills--------------------");
+            if (Skills.Count() == 0)
+            {
+                Console.WriteLine("No skills");
+            }
+            Console.WriteLine($"Skills: {string.Join(", ", Skills)}");
+            Console.WriteLine();
+            Console.WriteLine($"Git Link: {GitLink}");
+            Console.WriteLine($"LinkedIn Link: {LinkedInLink}");
+        }
     }
 }
