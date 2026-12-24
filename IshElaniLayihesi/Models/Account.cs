@@ -39,5 +39,12 @@ namespace IshElaniLayihesi.Models
         public UserRole UserRole { get; set; }
 
         public Guid AccountID { get; set; } // personun idsi 
+
+        public void Show()
+        {
+            Console.WriteLine($"ID: {ID}");
+            Console.WriteLine($"Username: {Username}");
+            Console.WriteLine($"Role: {UserRole}");
+        }
     }
 }

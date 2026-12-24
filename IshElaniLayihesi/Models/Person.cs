@@ -80,5 +80,15 @@ namespace IshElaniLayihesi.Models
                     throw new InvalidDataException();
             }
         }
+
+        public virtual void Show()
+        {
+            Console.WriteLine($"ID: {ID}");
+            Console.WriteLine($"Name: {Name}");
+            Console.WriteLine($"Surname: {Surname}");
+            Console.WriteLine($"City: {City}");
+            Console.WriteLine($"Phone: {Phone}");
+            Console.WriteLine($"Age: {Age}");
+        }
     }
 }

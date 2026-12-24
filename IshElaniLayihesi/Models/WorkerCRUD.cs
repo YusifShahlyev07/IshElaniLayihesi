@@ -90,21 +90,7 @@ namespace IshElaniLayihesi.Models
         {
             var worker = GetWorkerByID(id);
             worker.CVs.RemoveAll(x => x.ID == cv_id);
-        }
-
-        // vacancy muraciet
-        public static void FindVacancies(string title)
-        {
-            var vacancies = DataBase.Vacancies.FindAll(x => x.Title == title);
-            if (vacancies.Count() == 0)
-            {
-                Console.WriteLine($"NO vacancies for this title: {title}");
-            }
-            foreach (var v in vacancies)
-            {
-                if(v.IsActive)
-                    v.ShowVacancy();
-            }
+            DataBase.Save();
         }
 
         public static void Apply(Guid id, Guid cv_id, Guid vacancy_id)

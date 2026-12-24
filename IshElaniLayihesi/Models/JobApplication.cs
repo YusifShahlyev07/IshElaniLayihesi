@@ -11,7 +11,5 @@ namespace IshElaniLayihesi.Models
         public Guid WorkerID { get; set; }
         public Guid CvID { get; set; }
         public DateTime AppliedAt { get; set; } = DateTime.Now;
-
-        // constructor json ucun
     }
 }

@@ -73,6 +73,7 @@ namespace IshElaniLayihesi.Models
         public static void DeleteVacancy(Guid id)
         {
             DataBase.Vacancies.RemoveAll(x => x.ID == id);
+            DataBase.Save();
         }
     }
 }

@@ -34,8 +34,8 @@ namespace IshElaniLayihesi.Models
             var account = DataBase.Accounts.FirstOrDefault(x => x.Username == username && x.Password == password);
             if (account is null)
             {
-                throw new Exception("Username or password is wrong!");
                 DataBase.AddLog($"Login failed {username}: {password}");
+                throw new Exception("Username or password is wrong!");
             }
             DataBase.AddLog($"Logined succesfuly to {username}");
             return account;

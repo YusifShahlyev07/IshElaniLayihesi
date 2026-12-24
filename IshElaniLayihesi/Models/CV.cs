@@ -15,7 +15,7 @@ namespace IshElaniLayihesi.Models
 		{
 			get { return _speciality; }
 			set {
-				if (value?.Length >= 8)
+				if (value?.Length >= 4)
 					_speciality = value;
 				else
 					throw new InvalidDataException();
